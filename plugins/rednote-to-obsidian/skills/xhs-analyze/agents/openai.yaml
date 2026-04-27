@@ -1,0 +1,8 @@
+interface:
+  display_name: "Analyze XHS Notes"
+  short_description: "Find patterns and useful ideas in saved XHS notes."
+  brand_color: "#FF2442"
+  default_prompt: "Use $xhs-analyze to summarize patterns in my saved Xiaohongshu notes."
+
+policy:
+  allow_implicit_invocation: true

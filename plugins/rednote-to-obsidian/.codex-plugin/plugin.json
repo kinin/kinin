@@ -1,0 +1,41 @@
+{
+  "name": "rednote-to-obsidian",
+  "version": "0.1.0",
+  "description": "Codex skills for turning Xiaohongshu or Rednote posts into concise Obsidian Markdown notes and cover images.",
+  "author": {
+    "name": "chenxiachan",
+    "email": "",
+    "url": "https://github.com/chenxiachan"
+  },
+  "homepage": "https://github.com/chenxiachan/xhs-claude-skills",
+  "repository": "https://github.com/chenxiachan/xhs-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "xhs",
+    "xiaohongshu",
+    "rednote",
+    "obsidian",
+    "markdown"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rednote to Obsidian",
+    "shortDescription": "Save Xiaohongshu posts as sharp Obsidian notes.",
+    "longDescription": "A Codex port of chenxiachan/xhs-claude-skills. It provides skills for extracting single or batch Xiaohongshu posts, analyzing saved notes, and generating Xiaohongshu-style cover images.",
+    "developerName": "chenxiachan",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Analyze",
+      "Generate"
+    ],
+    "websiteURL": "https://github.com/chenxiachan/xhs-claude-skills",
+    "defaultPrompt": [
+      "Use $xhs to save this Xiaohongshu post into my Obsidian vault.",
+      "Use $xhs-batch to extract these Rednote links into local Markdown notes.",
+      "Use $xhs-analyze to find patterns in my saved Xiaohongshu notes."
+    ],
+    "brandColor": "#FF2442"
+  }
+}

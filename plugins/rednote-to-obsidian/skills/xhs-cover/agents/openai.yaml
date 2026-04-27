@@ -1,0 +1,8 @@
+interface:
+  display_name: "XHS Cover"
+  short_description: "Generate Xiaohongshu-style cover images."
+  brand_color: "#FF2442"
+  default_prompt: "Use $xhs-cover to generate a Xiaohongshu-style cover for this title."
+
+policy:
+  allow_implicit_invocation: true

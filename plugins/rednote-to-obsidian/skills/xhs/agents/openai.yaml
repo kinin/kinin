@@ -1,0 +1,8 @@
+interface:
+  display_name: "XHS to Obsidian"
+  short_description: "Extract one Xiaohongshu post into an Obsidian note."
+  brand_color: "#FF2442"
+  default_prompt: "Use $xhs to save this Xiaohongshu post into my Obsidian vault."
+
+policy:
+  allow_implicit_invocation: true
